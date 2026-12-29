@@ -169,7 +169,7 @@ export default function WhatsAppChatbot() {
     <div className="mt-2 space-y-2">
       {list.map((p) => (
         <div key={p.id} className="flex gap-2 bg-elevated gold-border rounded-lg p-2 items-center">
-          <img src={p.images[0]} alt={p.name} className="w-12 h-12 object-cover rounded" />
+          <img src={p.images[0]} alt={p.name} className="w-12 h-12 object-cover rounded" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
           <div className="flex-1 min-w-0">
             <div className="text-ivory text-xs font-medium truncate">{p.name}</div>
             <div className="text-gold text-sm font-bold">₹{p.price.toLocaleString("en-IN")} <span className="text-subtle line-through text-[10px]">₹{p.mrp.toLocaleString("en-IN")}</span></div>
@@ -184,17 +184,16 @@ export default function WhatsAppChatbot() {
   return (
     <>
       {!open && (
-        <div className="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 text-right">
-          <span className="inline-block bg-obsidian text-ivory text-xs px-3 py-1.5 rounded-md gold-border mb-2">Namaste! Sofa ke price janva che? Chat karo</span>
-          <button onClick={() => setOpen(true)} className="relative w-14 h-14 rounded-full bg-gold flex items-center justify-center shadow-lg hover:scale-105 transition-transform" aria-label="open chat">
-            <MessageCircle size={28} className="text-obsidian" />
+        <div className="fixed bottom-24 right-4 md:bottom-6 md:right-6 z-40 text-right">
+          <button onClick={() => setOpen(true)} className="relative w-12 h-12 md:w-14 md:h-14 rounded-full bg-gold flex items-center justify-center shadow-lg hover:scale-105 transition-transform" aria-label="open chat">
+            <MessageCircle size={20} className="text-obsidian" />
             <span className="absolute -top-1 -right-1 w-4 h-4 bg-emerald-500 rounded-full border-2 border-obsidian" />
           </button>
         </div>
       )}
 
       {open && (
-        <div className="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-[50] w-[360px] max-w-[calc(100vw-32px)]">
+        <div className="fixed bottom-24 right-4 md:bottom-6 md:right-6 z-40 w-[360px] max-w-[calc(100vw-32px)]">
           <div className="bg-card gold-border rounded-2xl shadow-2xl overflow-hidden">
             <div className="bg-elevated px-4 py-3 flex items-center justify-between gold-border border-b">
               <div className="flex items-center gap-3">

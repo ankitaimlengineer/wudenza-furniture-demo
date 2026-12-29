@@ -78,7 +78,7 @@ export default function About() {
             </div>
           </div>
           <div className="relative aspect-[3/4] rounded-2xl overflow-hidden gold-border">
-            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80&fit=crop" alt="Workshop" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=800&q=80&fit=crop" alt="Workshop" className="w-full h-full object-cover" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=800&q=80&fit=crop"; }} />
           </div>
         </div>
       </section>

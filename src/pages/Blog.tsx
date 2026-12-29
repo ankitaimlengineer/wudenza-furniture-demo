@@ -12,7 +12,7 @@ const ARTICLES = [
     title: "How to Choose the Perfect Sofa Size & Fabric for Your Ahmedabad Living Room",
     date: "2026-11-18",
     read: "4 min read",
-    img: U("1560448204-e02f11c3d0e2"),
+    img: U("1759722665610-e13e59aa117b"),
     excerpt: "Guide to sizing a sofa for your space and picking fabrics that breathe through Gujarat's heat.",
     proTip: "Measure your room doorway and ceiling height before buying — 84\" L-shape needs a wide entry in most 1500 sq. ft. homes.",
     body: (
@@ -31,7 +31,7 @@ const ARTICLES = [
     title: "Seasoned Sagwan (Teak) vs Engineered Wood: What Really Lasts 20+ Years?",
     date: "2026-11-05",
     read: "5 min read",
-    img: U("1517048676732-d65bc937f952"),
+    img: U("1604011854873-76e939ef5a5e"),
     excerpt: "How to spot real kiln-dried wood, understand termite resistance, and calculate long-term ROI.",
     proTip: "Ask for moisture content (<12%) and milling date — seasoned wood lasts generations, MDF does not.",
     body: (
@@ -50,7 +50,7 @@ const ARTICLES = [
     title: "Marble Top vs Solid Wood Dining Table: Choosing the Right Centerpiece for Your 3BHK/4BHK",
     date: "2026-10-22",
     read: "4 min read",
-    img: U("1502602898657-3e91760cbb34"),
+    img: U("1617806118233-18e1de247200"),
     excerpt: "Statuario marble maintenance tips and how to choose between 4-seater and 6-seater dining for your home.",
     proTip: "Use trivets and coasters always; marble is durable but scratches and stains with untreated acids.",
     body: (
@@ -67,7 +67,7 @@ const ARTICLES = [
     title: "5 Smart Wardrobe & Storage Ideas for Modern Apartments in Thaltej & Bopal",
     date: "2026-10-10",
     read: "6 min read",
-    img: U("1512917774080-9991f1c4c750"),
+    img: U("1784651858840-0f077fad4e1e"),
     excerpt: "Sliding vs hinged wardrobes, loft storage, and soft-close German hardware for smaller city homes.",
     proTip: "In small bedrooms, sliding doors save swing space and keep the room visually lighter.",
     body: (
@@ -104,7 +104,7 @@ export default function Blog() {
           {ARTICLES.map((a) => (
             <button key={a.id} onClick={() => setOpenId(a.id)} className="group bg-card gold-border rounded-2xl overflow-hidden text-left hover:border-gold/60 transition-colors">
               <div className="relative aspect-[16/9] overflow-hidden">
-                <img src={a.img} alt={a.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&q=80&fit=crop"; }} />
+                <img src={a.img} alt={a.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
                 <span className="absolute top-4 left-4 text-[10px] font-bold uppercase tracking-wider bg-gold text-obsidian px-2 py-1 rounded-md">{a.category}</span>
               </div>
               <div className="p-6">
@@ -128,7 +128,7 @@ export default function Blog() {
             <button onClick={() => setOpenId(null)} aria-label="close" className="absolute top-4 right-4 w-10 h-10 rounded-full bg-obsidian/70 text-ivory flex items-center justify-center hover:bg-gold hover:text-obsidian transition-colors z-10">
               <span className="text-xl font-bold">X</span>
             </button>
-            <img src={article.img} alt={article.title} className="w-full h-72 object-cover" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&q=80&fit=crop"; }} />
+            <img src={article.img} alt={article.title} className="w-full h-72 object-cover" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
             <div className="p-8">
               <span className="text-gold text-xs font-bold uppercase tracking-wider">{article.category}</span>
               <h2 className="font-display text-3xl text-ivory mt-2 mb-2">{article.title}</h2>

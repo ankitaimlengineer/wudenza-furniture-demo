@@ -8,16 +8,16 @@ import { siteData, navCollections } from "../data/siteData";
 
 const U = (id: string) => `https://images.unsplash.com/photo-${id}?w=1200&q=80&fit=crop`;
 
-const heroImg = U("1560448204-e02f11c3d0e2");
-const showroomImg = U("1586023492125-27b2c045efd7");
+const heroImg = U("1759722665610-e13e59aa117b");
+const showroomImg = U("1714872245785-674ae3038d21");
 
 const categoryImages: Record<string, string> = {
-  sofas: U("1560448204-e02f11c3d0e2"),
-  beds: U("1618221195710-dd6b41faaea6"),
-  dining: U("1502602898657-3e91760cbb34"),
-  wardrobes: U("1512917774080-9991f1c4c750"),
-  "tv-units-living": U("1586023492125-27b2c045efd7"),
-  "office-furniture": U("1517694712202-14dd9538aa97"),
+  sofas: U("1759722665610-e13e59aa117b"),
+  beds: U("1716078585943-cb45d6c21abb"),
+  dining: U("1617806118233-18e1de247200"),
+  wardrobes: U("1784651858840-0f077fad4e1e"),
+  "tv-units-living": U("1714872245785-674ae3038d21"),
+  "office-furniture": U("1623177623442-979c1e42c255"),
 };
 
 const categoryStartPrice: Record<string, string> = {
@@ -58,7 +58,7 @@ export default function Home() {
     <div className="bg-obsidian">
       {/* HERO */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden">
-        <img src={heroImg} alt="Wudenza showroom" className="absolute inset-0 w-full h-full object-cover" />
+        <img src={heroImg} alt="Wudenza showroom" className="absolute inset-0 w-full h-full object-cover" loading="eager" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=1200&q=80&fit=crop"; }} />
         <div className="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/80 to-obsidian/30" />
         <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 py-20">
@@ -96,7 +96,7 @@ export default function Home() {
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
           {navCollections.map((c) => (
             <Link key={c.slug} to={`/collections/${c.slug}`} className="group relative overflow-hidden rounded-xl gold-border aspect-[4/5]">
-              <img src={categoryImages[c.slug]} alt={c.label} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              <img src={categoryImages[c.slug]} alt={c.label} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=1200&q=80&fit=crop"; }} />
               <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/40 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-5">
                 <h3 className="font-display text-2xl text-ivory">{c.label}</h3>
@@ -207,7 +207,7 @@ export default function Home() {
       <section className="max-w-7xl mx-auto px-4 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           <div className="rounded-2xl overflow-hidden gold-border aspect-[4/3]">
-            <img src={showroomImg} alt="Wudenza showroom" className="w-full h-full object-cover" />
+            <img src={showroomImg} alt="Wudenza showroom" className="w-full h-full object-cover" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=1200&q=80&fit=crop"; }} />
           </div>
           <div>
             <span className="text-gold text-xs tracking-[0.3em] uppercase">Visit Us</span>

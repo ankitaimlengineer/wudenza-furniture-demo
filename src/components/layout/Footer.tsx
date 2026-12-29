@@ -16,10 +16,10 @@ export function Footer() {
         <div>
           <h4 className="text-ivory font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm">
-            {["/", "/collections", "/offers", "/gallery", "/about", "/testimonials", "/blog", "/faq", "/contact", "/book-visit"].map((href) => (
+            {["/", "/collections", "/offers", "/gallery", "/about", "/testimonials", "/blog", "/faq", "/contact", "/book-visit", "/privacy-policy", "/terms"].map((href) => (
               <li key={href}>
                 <Link to={href} className="text-muted hover:text-gold transition-colors">
-                  {href === "/" ? "Home" : href.replace("/", "").replace("-", " ").replace(/\b\w/g, (c) => c.toUpperCase())}
+                  {href === "/" ? "Home" : href === "/faq" ? "FAQ" : href.replace("/", "").replace("-", " ").replace(/\b\w/g, (c) => c.toUpperCase())}
                 </Link>
               </li>
             ))}

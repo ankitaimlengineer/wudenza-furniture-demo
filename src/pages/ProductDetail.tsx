@@ -76,7 +76,7 @@ export default function ProductDetail() {
         {/* Gallery */}
         <div>
           <div className="relative aspect-[4/3] rounded-xl overflow-hidden gold-border group">
-            <img src={product.images[activeImg]} alt={product.name} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&q=80&fit=crop"; }} />
+            <img src={product.images[activeImg]} alt={product.name} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="eager" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
             <div className="absolute inset-0 bg-gradient-to-t from-obsidian/40 to-transparent pointer-events-none" />
             {product.badge && (
               <span className="absolute top-4 left-4 bg-gold text-obsidian text-xs font-bold px-3 py-1 rounded-md">{product.badge}</span>
@@ -88,7 +88,7 @@ export default function ProductDetail() {
           <div className="flex gap-3 mt-4">
             {product.images.map((img, i) => (
               <button key={i} onClick={() => setActiveImg(i)} className={`w-20 h-20 rounded-lg overflow-hidden gold-border transition-all ${activeImg === i ? "border-gold ring-2 ring-gold/40" : "opacity-70 hover:opacity-100"}`}>
-                <img src={img} alt="" className="w-full h-full object-cover" />
+                <img src={img} alt="" className="w-full h-full object-cover" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
               </button>
             ))}
           </div>

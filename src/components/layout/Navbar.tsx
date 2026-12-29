@@ -12,11 +12,30 @@ export function Navbar() {
   const [collectionsOpen, setCollectionsOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const [wishlistOpen, setWishlistOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const { wishlistIds, toggleWishlist } = useStore();
   const navigate = useNavigate();
   const searchRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => { if (searchOpen) searchRef.current?.focus(); }, [searchOpen]);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    if (mobileOpen) document.body.style.overflow = "hidden";
+    else document.body.style.overflow = "";
+    return () => { document.body.style.overflow = ""; };
+  }, [mobileOpen]);
+
+  useEffect(() => {
+    if (wishlistOpen) document.body.style.overflow = "hidden";
+    else if (!mobileOpen) document.body.style.overflow = "";
+    return () => { if (!mobileOpen) document.body.style.overflow = ""; };
+  }, [wishlistOpen, mobileOpen]);
 
   const suggestions = searchQuery.trim().length > 1
     ? products.filter((p) => p.name.toLowerCase().includes(searchQuery.toLowerCase()) || p.category.toLowerCase().includes(searchQuery.toLowerCase())).slice(0, 6)
@@ -25,7 +44,7 @@ export function Navbar() {
 
   return (
     <>
-    <header className="sticky top-0 z-50 glass gold-border border-b">
+    <header className={`sticky top-0 z-50 ${scrolled ? "bg-obsidian" : "glass"} gold-border border-b`}>
       <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <Link to="/" className="flex flex-col leading-tight">
           <span className="font-display text-xl tracking-widest text-gold">WUDENZA</span>
@@ -113,7 +132,7 @@ export function Navbar() {
               <div className="mt-2 bg-card gold-border rounded-md overflow-hidden">
                 {suggestions.map((p) => (
                   <button key={p.id} onClick={() => { navigate(`/product/${p.slug}`); setSearchOpen(false); setSearchQuery(""); }} className="w-full text-left px-4 py-3 hover:bg-elevated flex items-center gap-3">
-                    <img src={p.images[0]} alt={p.name} className="w-10 h-10 object-cover rounded" />
+                    <img src={p.images[0]} alt={p.name} className="w-10 h-10 object-cover rounded" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
                     <div>
                       <div className="text-sm text-ivory">{p.name}</div>
                       <div className="text-xs text-muted">{p.category} · ₹{p.price.toLocaleString("en-IN")}</div>
@@ -127,7 +146,7 @@ export function Navbar() {
       )}
 
       {mobileOpen && (
-        <div className="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur">
+        <div className="fixed inset-0 z-50 bg-obsidian">
           <div className="p-4 flex justify-between items-center gold-border border-b">
             <span className="font-display text-gold tracking-widest">WUDENZA</span>
             <button onClick={() => setMobileOpen(false)} className="text-ivory"><X size={24} /></button>
@@ -174,7 +193,7 @@ export function Navbar() {
                 const waText = `Namaste Wudenza! Mane aa product vishe detail joie che: ${p.name} (Price: ₹${p.price.toLocaleString("en-IN")}).`;
                 return (
                   <div key={p.id} className="flex gap-3 gold-border rounded-lg p-3">
-                    <img src={p.images[0]} alt={p.name} className="w-16 h-16 object-cover rounded" />
+                    <img src={p.images[0]} alt={p.name} className="w-16 h-16 object-cover rounded" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
                     <div className="flex-1">
                       <div className="text-ivory text-sm font-medium">{p.name}</div>
                       <div className="text-gold text-sm font-bold">₹{p.price.toLocaleString("en-IN")}</div>

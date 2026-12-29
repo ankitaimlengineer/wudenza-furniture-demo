@@ -22,7 +22,7 @@ export function ProductCard({ product }: { product: Product }) {
     <div className="group bg-card gold-border rounded-xl overflow-hidden hover:border-gold/60 transition-all duration-300 flex flex-col">
       <div className="relative overflow-hidden aspect-[4/3]">
         <Link to={`/product/${product.slug}`} className="block w-full h-full">
-          <img src={product.images[0]} alt={product.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&q=80&fit=crop"; }} />
+          <img src={product.images[0]} alt={product.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
           <div className="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent" />
         </Link>
         {product.badge && (
