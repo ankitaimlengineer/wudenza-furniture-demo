@@ -29,7 +29,7 @@ export default function Testimonials() {
     <div className="bg-obsidian">
       <section className="max-w-7xl mx-auto px-4 py-16 md:py-24">
         <span className="text-gold text-xs tracking-[0.3em] uppercase">Testimonials</span>
-        <h1 className="font-display text-5xl md:text-6xl text-ivory mt-3 mb-10">Loved by Ahmedabad Homeowners</h1>
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mt-3 mb-10">Loved by Ahmedabad Homeowners</h1>
 
         {/* Google rating summary */}
         <div className="bg-card gold-border rounded-2xl p-8 mb-12 grid grid-cols-1 md:grid-cols-3 gap-8 items-center">

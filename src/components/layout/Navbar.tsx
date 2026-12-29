@@ -45,7 +45,7 @@ export function Navbar() {
   return (
     <>
     <header className={`sticky top-0 z-50 ${scrolled ? "bg-obsidian" : "glass"} gold-border border-b`}>
-      <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 h-16 flex items-center justify-between gap-2 sm:gap-4">
         <Link to="/" className="flex flex-col leading-tight">
           <span className="font-display text-xl tracking-widest text-gold">WUDENZA</span>
           <span className="text-[10px] tracking-[0.3em] text-muted">FURNITURE & INTERIOR</span>
@@ -149,10 +149,10 @@ export function Navbar() {
         <div className="fixed inset-0 z-50 bg-obsidian">
           <div className="p-4 flex justify-between items-center gold-border border-b">
             <span className="font-display text-gold tracking-widest">WUDENZA</span>
-            <button onClick={() => setMobileOpen(false)} className="text-ivory"><X size={24} /></button>
+            <button onClick={() => setMobileOpen(false)} className="text-ivory min-h-[44px] min-w-[44px] flex items-center justify-center"><X size={24} /></button>
           </div>
-          <div className="p-4 space-y-3 overflow-y-auto max-h-[calc(100vh-64px)]">
-            <Link to="/" onClick={() => setMobileOpen(false)} className="block text-ivory py-2">Home</Link>
+          <div className="p-4 space-y-1 overflow-y-auto max-h-[calc(100dvh-64px)]">
+            <Link to="/" onClick={() => setMobileOpen(false)} className="block text-ivory py-3 min-h-[44px] flex items-center">Home</Link>
             {navCollections.map((c) => (
               <details key={c.slug} className="text-ivory">
                 <summary className="cursor-pointer py-2 flex items-center justify-between">{c.label}<ChevronDown size={14} /></summary>
@@ -180,7 +180,7 @@ export function Navbar() {
     {wishlistOpen && (
       <div className="fixed inset-0 z-[60] flex justify-end">
         <div className="absolute inset-0 bg-obsidian/70" onClick={() => setWishlistOpen(false)} />
-        <div className="relative w-full max-w-md bg-card h-full overflow-y-auto p-6 gold-border border-l">
+        <div className="relative w-full max-w-md bg-card h-full max-h-[100dvh] overflow-y-auto p-6 gold-border border-l">
           <div className="flex items-center justify-between mb-6">
             <h2 className="font-display text-xl text-gold">Your Wishlist</h2>
             <button onClick={() => setWishlistOpen(false)} className="text-ivory"><X size={22} /></button>

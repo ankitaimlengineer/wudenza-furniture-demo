@@ -184,8 +184,8 @@ export default function WhatsAppChatbot() {
   return (
     <>
       {!open && (
-        <div className="fixed bottom-24 right-4 md:bottom-6 md:right-6 z-40 text-right">
-          <button onClick={() => setOpen(true)} className="relative w-12 h-12 md:w-14 md:h-14 rounded-full bg-gold flex items-center justify-center shadow-lg hover:scale-105 transition-transform" aria-label="open chat">
+        <div className="fixed bottom-[76px] right-3 md:bottom-6 md:right-6 z-40 text-right">
+          <button onClick={() => setOpen(true)} className="relative w-12 h-12 rounded-full bg-gold flex items-center justify-center shadow-lg hover:scale-105 transition-transform" aria-label="open chat">
             <MessageCircle size={20} className="text-obsidian" />
             <span className="absolute -top-1 -right-1 w-4 h-4 bg-emerald-500 rounded-full border-2 border-obsidian" />
           </button>
@@ -193,7 +193,7 @@ export default function WhatsAppChatbot() {
       )}
 
       {open && (
-        <div className="fixed bottom-24 right-4 md:bottom-6 md:right-6 z-40 w-[360px] max-w-[calc(100vw-32px)]">
+        <div className="fixed bottom-[76px] left-3 right-3 sm:left-auto sm:right-6 sm:w-[380px] h-[min(72dvh,540px)] z-40">
           <div className="bg-card gold-border rounded-2xl shadow-2xl overflow-hidden">
             <div className="bg-elevated px-4 py-3 flex items-center justify-between gold-border border-b">
               <div className="flex items-center gap-3">

@@ -33,7 +33,7 @@ export default function ProductDetail() {
   if (!product) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-24 text-center">
-        <h1 className="font-display text-4xl text-gold mb-4">Product Not Found</h1>
+        <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-gold mb-4">Product Not Found</h1>
         <p className="text-muted mb-6">The product you're looking for doesn't exist.</p>
         <Link to="/collections" className="bg-gold text-obsidian font-semibold px-6 py-3 rounded-md">Back to Collections</Link>
       </div>
@@ -85,7 +85,7 @@ export default function ProductDetail() {
               <Heart size={18} className={wishlisted ? "fill-gold text-gold" : "text-ivory"} />
             </button>
           </div>
-          <div className="flex gap-3 mt-4">
+           <div className="flex gap-3 mt-4 overflow-x-auto pb-2">
             {product.images.map((img, i) => (
               <button key={i} onClick={() => setActiveImg(i)} className={`w-20 h-20 rounded-lg overflow-hidden gold-border transition-all ${activeImg === i ? "border-gold ring-2 ring-gold/40" : "opacity-70 hover:opacity-100"}`}>
                 <img src={img} alt="" className="w-full h-full object-cover" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
@@ -102,9 +102,9 @@ export default function ProductDetail() {
             <span className="text-ivory font-medium">{product.rating}</span>
             <span className="text-muted text-sm">• {product.reviewCount} Verified Reviews</span>
           </div>
-          <h1 className="font-display text-4xl md:text-5xl text-ivory mb-4">{product.name}</h1>
+          <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mb-4">{product.name}</h1>
 
-          <div className="flex items-baseline gap-3 mb-2">
+          <div className="flex flex-wrap items-baseline gap-2 mb-2">
             <span className="text-gold font-bold text-3xl">{formatINR(product.price)}</span>
             <span className="text-subtle line-through text-lg">{formatINR(product.mrp)}</span>
             <span className="bg-gold/15 text-gold text-xs font-bold px-2 py-1 rounded-md">{product.discountPercent}% OFF</span>

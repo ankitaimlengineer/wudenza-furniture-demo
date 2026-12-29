@@ -74,7 +74,7 @@ export default function BookVisit() {
         <div className="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-6">
           <CheckCircle2 size={32} className="text-gold" />
         </div>
-        <h1 className="font-display text-4xl text-ivory mb-4">Visit Confirmed!</h1>
+        <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-ivory mb-4">Visit Confirmed!</h1>
         <p className="text-muted mb-8">Tamari showroom visit book thai gayi che! Amara Thaltej showroom executive tamne call kari confirm karshe.</p>
         <div className="bg-card gold-border rounded-2xl p-8 text-left mb-10">
           <h3 className="font-display text-xl text-gold mb-4">Booking Summary</h3>
@@ -100,7 +100,7 @@ export default function BookVisit() {
     <div className="max-w-7xl mx-auto px-4 py-12">
       <div className="mb-12">
         <span className="text-gold text-xs tracking-[0.3em] uppercase">Book a Visit</span>
-        <h1 className="font-display text-4xl md:text-5xl text-ivory mt-3">Reserve Your VIP Showroom Visit</h1>
+        <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mt-3">Reserve Your VIP Showroom Visit</h1>
         <p className="text-muted text-lg mt-3">Experience 12,000+ sq. ft. of handcrafted luxury at our Thaltej, SG Highway showroom.</p>
       </div>
 

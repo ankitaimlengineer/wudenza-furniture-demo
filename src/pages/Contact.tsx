@@ -24,7 +24,7 @@ export default function Contact() {
         <div className="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-6">
           <CheckCircle2 size={32} className="text-gold" />
         </div>
-        <h1 className="font-display text-4xl text-ivory mb-4">Message Sent</h1>
+        <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-ivory mb-4">Message Sent</h1>
         <p className="text-muted mb-8">Thank you! Amari team jaldithi tamne call karshe.</p>
         <a href={waUrl} target="_blank" rel="noreferrer" className="bg-gold text-obsidian font-semibold flex items-center justify-center gap-2 px-8 py-3.5 rounded-md hover:bg-gold-hover transition-colors inline-block mb-4">
           <MessageCircle size={18} /> Send Directly on WhatsApp
@@ -39,7 +39,7 @@ export default function Contact() {
       {/* HERO */}
       <section className="px-4 py-16 md:py-24 max-w-7xl mx-auto">
         <span className="text-gold text-xs tracking-[0.3em] uppercase">Get in Touch</span>
-        <h1 className="font-display text-5xl md:text-6xl text-ivory mt-3 mb-8">Visit Our Thaltej Showroom</h1>
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mt-3 mb-8">Visit Our Thaltej Showroom</h1>
         <p className="text-muted text-lg">Ground Floor, Titanium City Arcade, Near Thaltej Cross Road, SG Highway, Ahmedabad, Gujarat 380054.</p>
       </section>
 
@@ -81,7 +81,7 @@ export default function Contact() {
       {/* MAP + FORM */}
       <section className="max-w-7xl mx-auto px-4 pb-24">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
-          <div className="bg-card gold-border rounded-2xl overflow-hidden aspect-[3/2]">
+            <div className="bg-card gold-border rounded-2xl overflow-hidden aspect-[4/3] sm:aspect-[3/2]">
             <div className="relative w-full h-full">
               <iframe
                 title="Wudenza Furniture Showroom Location"

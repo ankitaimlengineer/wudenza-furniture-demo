@@ -38,15 +38,15 @@ export default function LeadPopupModal() {
   return (
     <>
       {open && (
-        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-obsidian/90 backdrop-blur p-4">
-          <div className="relative w-full max-w-lg bg-card gold-border rounded-2xl p-8 text-center shadow-2xl">
-            <button onClick={close} aria-label="close" className="absolute top-4 right-4 w-9 h-9 rounded-full bg-elevated border gold-border text-ivory flex items-center justify-center hover:bg-gold hover:text-obsidian transition-colors">
+        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-obsidian/90 backdrop-blur p-3">
+          <div className="relative w-full max-w-md bg-card gold-border rounded-2xl p-5 sm:p-7 text-center shadow-2xl max-h-[90dvh] overflow-y-auto">
+            <button onClick={close} aria-label="close" className="absolute top-3 right-3 w-9 h-9 rounded-full bg-elevated border gold-border text-ivory flex items-center justify-center hover:bg-gold hover:text-obsidian transition-colors min-h-[44px] min-w-[44px]">
               <X size={18} />
             </button>
             <span className="inline-block text-[10px] font-bold uppercase tracking-widest bg-gold text-obsidian px-4 py-1.5 rounded-full mb-6">Thaltej Showroom Exclusive Offer</span>
             {!submitted ? (
               <>
-                <h2 className="font-display text-4xl text-ivory mb-3">Get up to 40% OFF — Share your number</h2>
+                <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-ivory mb-3">Get up to 40% OFF — Share your number</h2>
                 <p className="text-muted text-sm mb-6">Year-End Luxury Sale brochure, best showroom price list & VIP discount coupon seedha tamara WhatsApp par melvo!</p>
                 <form onSubmit={handleSubmit} className="space-y-4 text-left">
                   <div className="space-y-2">

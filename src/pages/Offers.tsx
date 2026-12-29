@@ -68,16 +68,16 @@ export default function Offers() {
         <div className="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/60 to-obsidian/20" />
         <div className="relative z-10 max-w-3xl">
           <span className="text-gold text-xs tracking-[0.3em] uppercase border border-gold/40 px-3 py-1 rounded-full mb-6 inline-block">Year-End Grand Luxury Sale</span>
-          <h1 className="font-display text-5xl md:text-6xl text-ivory mb-6 leading-[1.05]">Up to 40% OFF</h1>
+          <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mb-6 leading-[1.05]">Up to 40% OFF</h1>
           <p className="text-muted text-lg mb-8 max-w-lg">
             On Sofas, Beds & Dining Sets + Free White-Glove Delivery in Ahmedabad & Gandhinagar. Limited-time festive privilege at our Thaltej SG Highway showroom.
           </p>
-          <div className="flex flex-wrap gap-4 md:gap-6 mb-10">
+          <div className="grid grid-cols-4 gap-2 sm:gap-4 md:gap-6 mb-10 max-w-sm sm:max-w-none">
             {["d", "h", "m", "s"].map((unit) => {
               const val = timer[unit as keyof typeof timer];
               return (
                 <div key={unit} className="flex flex-col items-center min-w-[70px]">
-                  <span className="text-gold font-mono text-4xl md:text-5xl font-bold">{String(val).padStart(2, "0")}</span>
+                  <span className="text-gold font-mono text-xl sm:text-4xl md:text-5xl font-bold">{String(val).padStart(2, "0")}</span>
                   <span className="text-subtle text-xs uppercase tracking-wider mt-1">
                     {unit === "d" ? "Days" : unit === "h" ? "Hours" : unit === "m" ? "Minutes" : "Seconds"}
                   </span>
@@ -96,7 +96,7 @@ export default function Offers() {
       <section className="max-w-7xl mx-auto px-4 py-20">
         <div className="text-center mb-16">
           <span className="text-gold text-xs tracking-[0.3em] uppercase">Active Offers</span>
-          <h2 className="font-display text-4xl text-ivory mt-3">Luxury Savings for Your Home</h2>
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-ivory mt-3">Luxury Savings for Your Home</h2>
         </div>
 
         {/* 1. Flat Discounts */}

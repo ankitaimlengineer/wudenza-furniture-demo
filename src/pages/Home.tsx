@@ -64,7 +64,7 @@ export default function Home() {
         <div className="relative z-10 max-w-7xl mx-auto px-4 py-20">
           <div className="max-w-2xl">
             <span className="inline-block text-[11px] tracking-[0.3em] text-gold border border-gold/40 px-4 py-1.5 rounded-full mb-6">THALTEJ, SG HIGHWAY • AHMEDABAD'S PREMIER SHOWROOM</span>
-            <h1 className="font-display text-5xl md:text-7xl text-ivory leading-[1.05] mb-6">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-7xl text-ivory leading-[1.05] mb-6">
               Crafted for <span className="italic text-gold">Royal</span> Gujarati Homes
             </h1>
             <p className="text-muted text-lg md:text-xl leading-relaxed mb-8 max-w-xl">
@@ -91,7 +91,7 @@ export default function Home() {
       <section className="max-w-7xl mx-auto px-4 py-20">
         <div className="text-center mb-12">
           <span className="text-gold text-xs tracking-[0.3em] uppercase">Collections</span>
-          <h2 className="font-display text-4xl md:text-5xl text-ivory mt-3">Shop by Category</h2>
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mt-3">Shop by Category</h2>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
           {navCollections.map((c) => (
@@ -113,7 +113,7 @@ export default function Home() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <span className="text-gold text-xs tracking-[0.3em] uppercase">Masterpieces</span>
-            <h2 className="font-display text-4xl md:text-5xl text-ivory mt-3">Best-Selling Masterpieces</h2>
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mt-3">Best-Selling Masterpieces</h2>
           </div>
           <div className="flex flex-wrap gap-2">
             {tabs.map((t) => (
@@ -139,7 +139,7 @@ export default function Home() {
           <div className="absolute inset-0 opacity-20" style={{ background: "radial-gradient(circle at 20% 50%, #D4AF37 0%, transparent 50%)" }} />
           <div className="relative z-10 max-w-3xl">
             <span className="text-gold text-xs tracking-[0.3em] uppercase">Year-End Grand Showroom Sale</span>
-            <h2 className="font-display text-4xl md:text-5xl text-ivory mt-3 mb-4">Up to 40% OFF</h2>
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mt-3 mb-4">Up to 40% OFF</h2>
             <ul className="text-muted space-y-1 mb-6 text-sm md:text-base">
               <li>• Extra Exchange Bonus up to ₹15,000</li>
               <li>• No-Cost EMI on all furniture</li>
@@ -159,7 +159,7 @@ export default function Home() {
       <section className="max-w-7xl mx-auto px-4 py-20">
         <div className="text-center mb-12">
           <span className="text-gold text-xs tracking-[0.3em] uppercase">Why Wudenza</span>
-          <h2 className="font-display text-4xl md:text-5xl text-ivory mt-3">Crafted for Generations</h2>
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mt-3">Crafted for Generations</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {pillars.map((p) => (
@@ -211,7 +211,7 @@ export default function Home() {
           </div>
           <div>
             <span className="text-gold text-xs tracking-[0.3em] uppercase">Visit Us</span>
-            <h2 className="font-display text-4xl md:text-5xl text-ivory mt-3 mb-6">Our Thaltej Showroom</h2>
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mt-3 mb-6">Our Thaltej Showroom</h2>
             <div className="space-y-3 text-muted mb-6">
               <div className="flex gap-3"><MapPin size={18} className="text-gold shrink-0 mt-0.5" /><span>{siteData.address}</span></div>
               <div className="flex gap-3"><Clock size={18} className="text-gold shrink-0" /><span>{siteData.timings} · Valet Parking Available</span></div>

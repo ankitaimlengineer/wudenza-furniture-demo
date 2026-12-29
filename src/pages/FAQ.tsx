@@ -45,7 +45,7 @@ export default function FAQ() {
   return (
     <div className="max-w-7xl mx-auto px-4 py-16">
       <span className="text-gold text-xs tracking-[0.3em] uppercase">FAQ</span>
-      <h1 className="font-display text-5xl md:text-6xl text-ivory mt-3 mb-8">Frequently Asked Questions</h1>
+      <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mt-3 mb-8">Frequently Asked Questions</h1>
 
       <div className="relative mb-8 max-w-xl">
         <input
@@ -66,7 +66,7 @@ export default function FAQ() {
       <div className="space-y-4">
         {filtered.map((f, i) => (
           <div key={i} className="bg-card gold-border rounded-xl overflow-hidden">
-            <button onClick={() => setOpenIdx(openIdx === i ? null : i)} className="w-full text-left px-6 py-5 flex items-center justify-between hover:bg-elevated transition-colors">
+            <button onClick={() => setOpenIdx(openIdx === i ? null : i)} className="w-full text-left px-4 sm:px-6 py-4 sm:py-5 flex items-start justify-between gap-3 hover:bg-elevated transition-colors">
               <span className="text-ivory font-medium">{f.q}</span>
               <ChevronDown size={18} className={`text-gold transition-transform ${openIdx === i ? "rotate-180" : ""}`} />
             </button>

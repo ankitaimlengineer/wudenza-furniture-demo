@@ -10,7 +10,7 @@ export default function PrivacyPolicy() {
     <div className="bg-obsidian">
       <section className="max-w-3xl mx-auto px-4 py-16 md:py-24">
         <span className="text-gold text-xs tracking-[0.3em] uppercase">Privacy Policy</span>
-        <h1 className="font-display text-5xl md:text-6xl text-ivory mt-3 mb-10">Privacy Policy</h1>
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mt-3 mb-10">Privacy Policy</h1>
         <p className="text-muted text-sm mb-6">Last updated: December 2026</p>
 
         <div className="space-y-8 text-muted text-sm leading-relaxed">

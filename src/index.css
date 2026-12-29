@@ -21,11 +21,13 @@
     color: #F8F5EE;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
   }
   body {
     margin: 0;
     background-color: #0A0A0C;
     color: #F8F5EE;
+    overflow-x: clip;
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);

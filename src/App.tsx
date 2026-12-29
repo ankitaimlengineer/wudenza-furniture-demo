@@ -33,7 +33,7 @@ export default function App() {
         <ScrollToTop />
         <AnnouncementBar />
         <Navbar />
-        <main className="min-h-screen pb-16 md:pb-0 overflow-x-hidden">
+        <main className="min-h-screen pb-16 md:pb-0 overflow-x-clip">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/collections" element={<Collections />} />

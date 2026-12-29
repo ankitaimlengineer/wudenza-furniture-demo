@@ -33,7 +33,7 @@ export default function About() {
         <div className="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/60 to-obsidian/20" />
         <div className="relative z-10 max-w-3xl">
           <span className="text-gold text-xs tracking-[0.3em] uppercase border border-gold/40 px-3 py-1 rounded-full mb-6 inline-block">Our Story</span>
-          <h1 className="font-display text-5xl md:text-6xl text-ivory mb-6 leading-[1.05]">Crafted in Ahmedabad, <br className="hidden md:block" />Loved Across Gujarat</h1>
+          <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mb-6 leading-[1.05]">Crafted in Ahmedabad, <br className="hidden md:block" />Loved Across Gujarat</h1>
           <p className="text-muted text-lg md:text-xl leading-relaxed mb-8 max-w-xl">
             Wudenza Furniture & Interior is Thaltej, SG Highway's trusted destination for heirloom-quality Sagwan wood furniture and Italian-inspired luxury interiors. Every piece is handcrafted in our own workshops and finished to match your space — not a template, not imported stock.
           </p>
@@ -61,7 +61,7 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div>
             <span className="text-gold text-xs tracking-[0.3em] uppercase">Craftsmanship</span>
-            <h2 className="font-display text-4xl text-ivory mt-3 mb-6">Materials That Last Generations</h2>
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-ivory mt-3 mb-6">Materials That Last Generations</h2>
             <p className="text-muted text-lg leading-relaxed mb-6">
               We use seasoned Sagwan and Burma teak — termite-resistant, kiln-dried and hand-sanded. Upholstery ranges from Italian velvet to breathable linen, and our marble tops are genuine Statuario with brass inlay. Nothing is MDF, nothing is veneer shortcut.
             </p>
@@ -87,7 +87,7 @@ export default function About() {
       <section className="max-w-7xl mx-auto px-4 py-20 bg-card/30 rounded-3xl gold-border border">
         <div className="text-center mb-12">
           <span className="text-gold text-xs tracking-[0.3em] uppercase">Compare</span>
-          <h2 className="font-display text-4xl text-ivory mt-3">Wudenza vs Regular Furniture Stores</h2>
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words text-ivory mt-3">Wudenza vs Regular Furniture Stores</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {pillars.map((p) => (
@@ -102,7 +102,7 @@ export default function About() {
 
       {/* CTA */}
       <section className="max-w-7xl mx-auto px-4 py-24 text-center">
-        <h2 className="font-display text-4xl md:text-5xl text-ivory mb-6">Visit Our Thaltej Experience Centre</h2>
+        <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl leading-[1.15] break-words md:text-5xl text-ivory mb-6">Visit Our Thaltej Experience Centre</h2>
         <p className="text-muted text-lg mb-10 max-w-2xl mx-auto">Ground Floor, Titanium City Arcade, Near Thaltej Cross Road, SG Highway, Ahmedabad.</p>
         <div className="flex flex-wrap gap-4 justify-center">
           <Link to="/book-visit" className="bg-gold hover:bg-gold-hover text-obsidian font-semibold px-7 py-3.5 rounded-md transition-colors">Book VIP Visit</Link>

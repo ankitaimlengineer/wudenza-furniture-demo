@@ -57,7 +57,7 @@ export default function Gallery() {
     <div className="bg-obsidian">
       <section className="px-4 py-16 md:py-24 max-w-7xl mx-auto">
         <span className="text-gold text-xs tracking-[0.3em] uppercase">Gallery</span>
-        <h1 className="font-display text-5xl md:text-6xl text-ivory mt-3 mb-8">Our Showroom & Real Installations</h1>
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mt-3 mb-8">Our Showroom & Real Installations</h1>
         <p className="text-muted text-lg mb-10 max-w-2xl">A glimpse inside the Thaltej Experience Centre and real Ahmedabad customer homes — living rooms, bedrooms & dining spaces completed by Wudenza.</p>
         <div className="flex flex-wrap gap-2 mb-12">
           {categories.map((c) => (
@@ -83,8 +83,8 @@ export default function Gallery() {
 
       {/* LIGHTBOX */}
       {current && (
-        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-obsidian/95 backdrop-blur p-4">
-          <div className="relative w-full max-w-4xl max-h-[92vh] overflow-hidden rounded-2xl gold-border">
+        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-obsidian/95 backdrop-blur p-3">
+          <div className="relative w-full max-w-4xl max-h-[80dvh] overflow-hidden rounded-2xl gold-border">
             <img src={current.img} alt={current.title} className="w-full h-full object-contain max-h-[80vh] bg-elevated" onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1759722665610-e13e59aa117b?w=900&q=80&fit=crop"; }} />
             <button onClick={() => setLightbox(null)} aria-label="close" className="absolute top-4 right-4 w-10 h-10 rounded-full bg-obsidian/70 text-ivory flex items-center justify-center hover:bg-gold hover:text-obsidian transition-colors">
               <X size={22} />

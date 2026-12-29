@@ -98,7 +98,7 @@ export default function Blog() {
     <div className="bg-obsidian">
       <section className="max-w-7xl mx-auto px-4 py-16 md:py-24">
         <span className="text-gold text-xs tracking-[0.3em] uppercase">Blog / Interior Tips</span>
-        <h1 className="font-display text-5xl md:text-6xl text-ivory mt-3 mb-10">Advice from Our Interior Team</h1>
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.15] break-words md:text-6xl text-ivory mt-3 mb-10">Advice from Our Interior Team</h1>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {ARTICLES.map((a) => (
@@ -124,7 +124,7 @@ export default function Blog() {
       {/* READER MODAL */}
       {article && (
         <div className="fixed inset-0 z-[70] flex items-center justify-center bg-obsidian/95 backdrop-blur p-4">
-          <div className="relative w-full max-w-3xl max-h-[92vh] overflow-y-auto rounded-2xl gold-border bg-card">
+          <div className="relative w-full max-w-3xl max-h-[90dvh] overflow-y-auto rounded-2xl gold-border bg-card p-4 sm:p-8">
             <button onClick={() => setOpenId(null)} aria-label="close" className="absolute top-4 right-4 w-10 h-10 rounded-full bg-obsidian/70 text-ivory flex items-center justify-center hover:bg-gold hover:text-obsidian transition-colors z-10">
               <span className="text-xl font-bold">X</span>
             </button>
